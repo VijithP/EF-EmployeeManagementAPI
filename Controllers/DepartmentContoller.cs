@@ -60,6 +60,7 @@ public class DepartmentController : ControllerBase
             return NotFound();
 
         existingDepartment.Name = department.Name;
+        existingDepartment.UpdatedAt = DateTime.UtcNow;
         await _context.SaveChangesAsync();
         return NoContent();
     }

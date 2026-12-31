@@ -42,6 +42,9 @@ C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Microsoft.OpenApi.dl
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Mono.TextTemplating.dll
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\System.ClientModel.dll
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\System.CodeDom.dll
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\System.Composition.AttributedModel.dll
@@ -150,6 +153,7 @@ C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAP
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.csproj.CoreCompileInputs.cache
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.MvcApplicationPartsAssemblyInfo.cs
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.sourcelink.json
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -165,6 +169,3 @@ C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\refint\EmployeeManag
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.pdb
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\EmployeeManagementAPI.genruntimeconfig.cache
 C:\PRACTISE_PROJECT\EmployeeManagementAPI\obj\Debug\net10.0\ref\EmployeeManagementAPI.dll
-C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
-C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
-C:\PRACTISE_PROJECT\EmployeeManagementAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
