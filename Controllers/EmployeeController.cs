@@ -24,6 +24,8 @@ public class EmployeeController : ControllerBase
             .AsNoTracking()
             .ToListAsync();
 
+        
+
         return Ok(employees);
     }
 
@@ -34,13 +36,17 @@ public class EmployeeController : ControllerBase
         var employee = await _context.Employees
             .FindAsync(id);
 
+
         if (employee == null)
             return NotFound("Employee not found");
+
+        var existingDepartment = await _context.Departments.FirstOrDefaultAsync(d => d.Id == employee.DepartmentId);
+        employee.Department = existingDepartment;
 
         return Ok(employee);
     }
 
-    // POST: api/Employee
+      // POST: api/Employee
     [HttpPost]
     public async Task<IActionResult> CreateEmployee(Employee employee)
     {
@@ -54,44 +60,44 @@ public class EmployeeController : ControllerBase
             employee);
     }
 
-    // // PUT: api/Employee/1
-    // [HttpPut("{id}")]
-    // public async Task<IActionResult> UpdateEmployee(
-    //     int id, Employee employee)
-    // {
-    //     if (id != employee.Id)
-    //         return BadRequest("Employee ID mismatch");
+    // PUT: api/Employee/1
+    [HttpPut("{id}")]
+    public async Task<IActionResult> UpdateEmployee(
+        int id, Employee employee)
+    {
+        if (id != employee.Id)
+            return BadRequest("Employee ID mismatch");
 
-    //     var existingEmployee = await _context.Employees
-    //         .FindAsync(id);
+        var existingEmployee = await _context.Employees
+            .FindAsync(id);
 
-    //     if (existingEmployee == null)
-    //         return NotFound("Employee not found");
+        if (existingEmployee == null)
+            return NotFound("Employee not found");
 
-    //     existingEmployee.Name = employee.Name;
-    //     existingEmployee.Email = employee.Email;
-    //     existingEmployee.Salary = employee.Salary;
-    //     existingEmployee.Department = employee.Department;
+        existingEmployee.Name = employee.Name;
+        existingEmployee.Email = employee.Email;
+        existingEmployee.Salary = employee.Salary;
+        existingEmployee.DepartmentId = employee.DepartmentId;
 
-    //     await _context.SaveChangesAsync();
+        await _context.SaveChangesAsync();
 
-    //     return Ok(existingEmployee);
-    // }
+        return Ok(existingEmployee);
+    }
 
-    // // DELETE: api/Employee/1
-    // [HttpDelete("{id}")]
-    // public async Task<IActionResult> DeleteEmployee(int id)
-    // {
-    //     var employee = await _context.Employees
-    //         .FindAsync(id);
+    // DELETE: api/Employee/1
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> DeleteEmployee(int id)
+    {
+        var employee = await _context.Employees
+            .FindAsync(id);
 
-    //     if (employee == null)
-    //         return NotFound("Employee not found");
+        if (employee == null)
+            return NotFound("Employee not found");
 
-    //     _context.Employees.Remove(employee);
+        _context.Employees.Remove(employee);
 
-    //     await _context.SaveChangesAsync();
+        await _context.SaveChangesAsync();
 
-    //     return NoContent();
-    // }
+        return NoContent();
+    }
 }

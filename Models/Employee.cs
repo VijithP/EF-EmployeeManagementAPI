@@ -7,5 +7,6 @@ namespace EmployeeManagementAPI.Models
         public string? Email { set; get; }
         public decimal Salary { set; get; }
         public int DepartmentId { set; get; }
+        public Department? Department { set; get; }
     }
 }
